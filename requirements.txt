@@ -1,4 +1,4 @@
-autograd~=1.6
+autograd~=1.8
 future>=0.18.2
 matplotlib~=3.9
 numpy~=1.26
