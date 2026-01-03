@@ -59,7 +59,7 @@ class PGMM(MFA):
         super().__init__(data)
 
     def init_params(self, num_components, q, scale=1.0, use_kmeans=False, **kwargs):
-        """Initialize the PGMM with random parameters.
+        r"""Initialize the PGMM with random parameters.
 
         Parameters
         ----------

@@ -38,7 +38,7 @@ class MFA(MM):
         return -self.fac_log_likelihood(params, self.data)
 
     def mvn_cov_logpdf(self, X, mu, cov):
-        """Computes the multivariate normal log probability density function.
+        r"""Computes the multivariate normal log probability density function.
 
         Parameters
         ----------
@@ -92,7 +92,7 @@ class MFA(MM):
         return KMeans(num_components, **kwargs).fit(self.data).cluster_centers_
 
     def init_params(self, num_components, q, scale=1.0, use_kmeans=False, **kwargs):
-        """Initialize the MFA with random parameters.
+        r"""Initialize the MFA with random parameters.
 
         Parameters
         ----------
@@ -216,7 +216,7 @@ class MFA(MM):
         check_probdist(np.array(proportions))
 
     def fac_log_likelihood(self, params, data):
-        """Calculates the log-likelihood for the MFA model.
+        r"""Calculates the log-likelihood for the MFA model.
 
         Notes
         -----

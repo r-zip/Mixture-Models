@@ -45,7 +45,7 @@ class MM(object):
         self.num_datapoints = np.shape(self.data)[0]
 
     def mvn_logpdf(self, X, mu, cov_sqrt):
-        """Computes the multivariate normal log probability density function.
+        r"""Computes the multivariate normal log probability density function.
 
         Parameters
         ----------

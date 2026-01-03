@@ -10,7 +10,7 @@ class GMM_Constrainted(GMM):
     """
 
     def init_params(self, num_components, scale=1.0, use_kmeans=False, **kwargs):
-        """Initialize the constrained GMM with random parameters.
+        r"""Initialize the constrained GMM with random parameters.
 
         Parameters
         ----------

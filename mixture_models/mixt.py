@@ -13,7 +13,7 @@ class TMM(GMM):
     """
 
     def init_params(self, num_components, scale=1.0, use_kmeans=False, **kwargs):
-        """Initialize the mixture-of-t model with random parameters.
+        r"""Initialize the mixture-of-t model with random parameters.
 
         Parameters
         ----------
@@ -133,7 +133,7 @@ class TMM(GMM):
         check_probdist(np.array(proportions))
 
     def likelihood(self, params):
-        """Calculates the log-likelihood for the mixture-of-t model.
+        r"""Calculates the log-likelihood for the mixture-of-t model.
 
         Notes
         -----

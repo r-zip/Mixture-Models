@@ -97,7 +97,7 @@ class Mclust(MM):
         super().__init__(data)
 
     def init_params(self, num_components, scale=1.0, use_kmeans=False, **kwargs):
-        """
+        r"""
         Initializes the Mclust model with random parameters.
 
         Parameters
@@ -187,7 +187,7 @@ class Mclust(MM):
         return return_dict
 
     def unpack_params(self, params):
-        """Expands a dictionary of named parameters into a tuple.
+        r"""Expands a dictionary of named parameters into a tuple.
 
         Parameters
         ----------
@@ -324,7 +324,7 @@ class Mclust(MM):
         check_probdist(np.array(proportions))
 
     def likelihood(self, params):
-        """Calculates the log-likelihood for the Mclust model.
+        r"""Calculates the log-likelihood for the Mclust model.
 
         Notes
         -----

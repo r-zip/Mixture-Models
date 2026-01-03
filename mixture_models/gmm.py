@@ -46,7 +46,7 @@ class GMM(MM):
         )
 
     def alt_gmm_log_likelihood(self, params, data):
-        """Calculates the log-likelihood for the GMM model.
+        r"""Calculates the log-likelihood for the GMM model.
 
         Notes
         -----
@@ -87,7 +87,7 @@ class GMM(MM):
         return -self.alt_objective(params)
 
     def init_params(self, num_components, scale=1.0, use_kmeans=False, **kwargs):
-        """Initialize the GMM with random parameters.
+        r"""Initialize the GMM with random parameters.
 
         Parameters
         ----------
